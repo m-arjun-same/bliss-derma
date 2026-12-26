@@ -1,0 +1,101 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Treatments — Bliss, Bandra West</title>
+<meta name="description" content="Every Bliss treatment, as you scroll — dental, orthodontics, skin, laser and hair. Assessment first, written estimate before treatment.">
+<meta property="og:title" content="Treatments — Bliss"><meta property="og:image" content="https://m-arjun-same.github.io/bliss-derma/images/dffc0076.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Italianno&display=swap" rel="stylesheet">
+<style>
+*{margin:0;box-sizing:border-box}body{font-family:Fraunces,serif;background:#0E0E0E;color:#FFF6E8;overflow-x:hidden}
+a{color:inherit;text-decoration:none}button{font:inherit;background:none;border:0;color:inherit;cursor:pointer}
+nav{position:fixed;inset:0 0 auto;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:20px clamp(18px,4vw,54px);mix-blend-mode:difference;color:#fff}
+nav .logo{font-family:Italianno,cursive;font-size:52px;line-height:.8}
+nav .links{display:flex;gap:34px;letter-spacing:.3em;font-size:11px;text-transform:uppercase;font-family:sans-serif}
+.wheel-pin{background:#0E0E0E;color:#FFF6E8;height:calc(100vh + 4600px);position:relative}
+.wheel-stage{position:sticky;top:0;height:100svh;overflow:hidden}
+.wheel{position:absolute;left:-743px;top:-19px;width:1026px;height:1026px}
+.wheel button{position:absolute;left:50%;top:50%;transform-origin:0 0;font-size:64px;font-weight:300;line-height:1;color:rgba(255,246,232,.5);white-space:nowrap;padding-left:460px;text-align:left}
+.wheel button.on{color:#FFF000;font-style:italic;font-weight:400}
+.wheel::before{content:"";position:absolute;inset:53px;border:1px solid rgba(255,246,232,.22);border-radius:50%}
+.wheel button::before{content:"";position:absolute;left:438px;top:50%;width:16px;border-top:1px solid rgba(255,246,232,.5)}
+.wheel button.on::before{border-color:#FFF000}
+.wheel-panel{position:absolute;left:58.8%;right:40px;top:128px}
+.wheel-panel h2{font-size:80px;font-weight:300;line-height:1.1;letter-spacing:-.02em}
+.wheel-panel>p{margin:16px 0 0;width:384px;font-size:19px;line-height:1.45;color:rgba(255,246,232,.85)}
+#wheelSpec{margin-top:80px;width:430px;max-width:100%}
+.spec{border-top:1px solid rgba(255,246,232,.22);padding:13px 0;display:grid;grid-template-columns:104px 1fr auto;align-items:baseline;min-height:50px;font-size:18px}
+.spec .k{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,246,232,.6)}
+.spec .price{color:#FFF000;font-style:italic;text-align:right}
+.spec small{display:block;color:rgba(255,246,232,.65);font-size:14px;margin-top:3px}
+.book{display:inline-block;margin-top:26px;letter-spacing:.22em;font-size:14px;text-transform:uppercase;font-weight:600}
+.book:hover{color:#FFF000}
+.end{padding:110px clamp(18px,4vw,54px);text-align:center}
+.end h2{font-size:clamp(52px,9vw,128px);font-weight:300;line-height:1}
+.end h2 em{font-style:italic;color:#FFF000}
+.end p{margin:26px auto 36px;max-width:480px;color:rgba(255,246,232,.75);font-size:18px;line-height:1.6}
+.btn{display:inline-block;border:1px solid #FFF6E8;border-radius:999px;padding:18px 36px;letter-spacing:.28em;font-size:12px;text-transform:uppercase;font-family:sans-serif}
+.btn:hover{background:#FFF000;color:#0E0E0E;border-color:#FFF000}
+footer{border-top:1px solid rgba(255,246,232,.18);padding:34px clamp(18px,4vw,54px);display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;color:rgba(255,246,232,.65);font-size:14px}
+@media(max-width:900px){
+nav .links{display:none}
+.wheel-pin{height:calc(100vh + 4200px)}
+.wheel{left:-448px;top:calc(47% - 250px);width:499px;height:499px}
+.wheel::before{inset:26px}
+.wheel button{font-size:41.6px;padding-left:245px}
+.wheel button::before{left:224px;width:13px}
+.wheel-panel{left:16px;right:16px;top:0;bottom:0}
+.wheel-panel h2{font-size:44px;margin-top:92px}
+.wheel-panel>p{width:auto;font-size:16px}
+#wheelSpec{position:absolute;left:0;right:0;bottom:26px;margin:0;width:auto}
+.spec{grid-template-columns:86px 1fr auto;font-size:16px}
+}
+</style></head><body>
+<nav><a class="logo" href="index.html">Bliss</a><div class="links"><a href="index.html">Home</a><a href="index.html#clients">Clients</a><a href="index.html#doctors">Doctors</a><a href="https://wa.me/917045218504" target="_blank" rel="noopener">Book</a></div></nav>
+
+<section class="wheel-pin" id="wheelPin" aria-label="Pick the treatment">
+<div class="wheel-stage"><div class="wheel" id="wheel"></div>
+<div class="wheel-panel"><h2>Pick the<br>treatment.</h2>
+<p>Every treatment we offer, as you scroll — what it includes, who it is for, and how it starts.</p>
+<div id="wheelSpec"></div></div></div>
+</section>
+
+<section class="end"><h2>Not sure?<br><em>Ask us.</em></h2>
+<p>Assessment first, written estimate before treatment. Tell us your concern on WhatsApp and we will route you to the gentlest effective option.</p>
+<a class="btn" href="https://wa.me/917045218504?text=Hi%20Bliss%2C%20I%20need%20help%20choosing%20a%20treatment" target="_blank" rel="noopener">WhatsApp +91 70452 18504</a></section>
+<footer><span>© 2026 Bliss Skin & Dental Polyclinic · Hill Road, Bandra West</span><span>Mon–Fri 10–8 · Sat–Sun 10–7</span></footer>
+
+<script>
+const TREATMENTS=[
+['Smile Design','Whitening, bonding, veneers — planned around your face','Chips, gaps, stains, shape','Assessment first'],
+['Braces & Aligners','Metal, ceramic or clear aligners with bite correction','Crowding, gaps, bite issues','MDS orthodontist'],
+['Dental Implants','Single tooth to full rehabilitation, failed-implant care','Missing or failing teeth','CBCT planned'],
+['Root Canal','Microscope-guided, single-visit where suitable','Deep decay, tooth pain','Crown after'],
+['Cleaning & Polish','Check-up, scaling, polish, gum check','Everyone, every 6 months','Same visit'],
+['Laser Hair Reduction','Diode laser, settings for Indian skin tones','Face, underarms, full body','Patch test first'],
+['HydraFacial','Deep cleanse, exfoliation, hydration, glow','Dull, congested, event skin','Same-day glow'],
+['Botox & Fillers','Subtle injectables, natural movement kept','Lines, volume, lips','Assessed first'],
+['Acne & Scars','Peels, microneedling, medical care sequenced','Active acne, marks, scars','Skin-type first'],
+['Pigmentation & Peels','Chemical peels for melasma and tan','Pigmentation, uneven tone','SPF plan included'],
+['Hair Fall & PRP','Assessment-led PRP and medical hair care','Thinning, shedding','Sessions planned'],
+['Laser Tattoo Removal','Q-switch laser, gradual fading','Unwanted tattoos','Patch test first']];
+const wheel=document.getElementById('wheel'),STEP=13;
+wheel.innerHTML=TREATMENTS.map((b,i)=>`<button data-i="${i}">${b[0]}</button>`).join('');
+const btns=[...wheel.children];let cur=-1;
+const spec=i=>{if(i===cur)return;cur=i;const[name,includes,who,plan]=TREATMENTS[i];
+btns.forEach((b,j)=>b.classList.toggle('on',j===i));
+document.getElementById('wheelSpec').innerHTML=`
+<div class="spec"><span class="k">${String(i+1).padStart(2,'0')} / ${TREATMENTS.length}</span><span>${name}</span><span></span></div>
+<div class="spec"><span class="k">Includes</span><span>${includes}</span><span></span></div>
+<div class="spec"><span class="k">For</span><span>${who}</span><span></span></div>
+<div class="spec"><span class="k">Plan</span><span>Written estimate<small>before treatment begins</small></span><span class="price">${plan}</span></div>
+<a class="book" href="https://wa.me/917045218504?text=${encodeURIComponent('Hi Bliss, I want to book: '+name)}" target="_blank" rel="noopener">Book this treatment →</a>`;};
+const place=f=>btns.forEach((b,i)=>{const a=(i-f)*STEP;
+b.style.transform=`rotate(${a}deg) translateY(-50%)`;b.style.opacity=Math.max(.1,1-Math.abs(i-f)*.17)});
+const pinEl=document.getElementById('wheelPin');
+const onScroll=()=>{const r=pinEl.getBoundingClientRect(),total=pinEl.offsetHeight-innerHeight;
+const p=Math.min(1,Math.max(0,-r.top/total)),f=p*(TREATMENTS.length-1);place(f);spec(Math.round(f));
+if(innerWidth<900){const h=document.querySelector('.wheel-panel'),o=Math.max(0,1-p*10);
+h.querySelector('h2').style.opacity=o;h.querySelector('p').style.opacity=o}};
+btns.forEach(b=>b.onclick=()=>{const i=+b.dataset.i,total=pinEl.offsetHeight-innerHeight;
+scrollTo({top:pinEl.offsetTop+total*i/(TREATMENTS.length-1),behavior:'smooth'})});
+addEventListener('scroll',()=>requestAnimationFrame(onScroll),{passive:true});
+addEventListener('resize',onScroll);onScroll();
+</script></body></html>
